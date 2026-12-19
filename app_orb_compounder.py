@@ -320,4 +320,3 @@ if run_btn:
     st.dataframe(trades_df, use_container_width=True, height=350)
 else:
     st.info("Configure your parameters in the left sidebar and click **Run Backtest** to generate the equity curve, drawdown chart, and trade log.")
-EOF
